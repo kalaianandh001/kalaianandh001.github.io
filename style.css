@@ -47,8 +47,8 @@ ul, ol { list-style: none; }
 .socials a { color: var(--text); text-decoration: none; }
 .socials a:hover { color: var(--accent-2); }
 .placeholder { color: var(--muted); border: 1px dashed var(--line); border-radius: 6px; padding: .1rem .6rem; font-size: .9rem; }
-.photo { justify-self: center; width: min(320px, 75vw); aspect-ratio: 4 / 5; border-radius: 160px 160px 20px 20px; background: linear-gradient(160deg, var(--accent), var(--accent-2)); display: grid; place-content: center; text-align: center; color: #0d1022; overflow: hidden; }
-.photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.photo { justify-self: center; width: min(320px, 75vw); aspect-ratio: 1; border-radius: 50%; background: linear-gradient(160deg, var(--accent), var(--accent-2)); display: grid; place-content: center; text-align: center; color: #0d1022; overflow: hidden; }
+.photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; border-radius: 50%; }
 .photo:has(img) { display: block; }
 .initials { font: 800 6rem/1 var(--display); }
 .photo-note { font-weight: 600; margin-top: .8rem; }
